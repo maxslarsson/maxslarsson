@@ -1,4 +1,6 @@
-I write flight software for a living, and most of what I build is embedded and low-level. Outside of work that means custom Linux images built with far too much Nix, like the one that runs [Cornell Rocketry's nitrous fill station](https://github.com/cornellrocketryteam/Software25-26/tree/main/nix/mixos-configurations/fill-station). I also made [a programming language](https://flick-lang.com).
+I write flight software for a living. For Cornell Rocketry I built the Linux image that runs our [nitrous fill station](https://github.com/cornellrocketryteam/Software25-26/tree/main/nix/mixos-configurations/fill-station). In my spare time I made [a programming language](https://flick-lang.com) and far too much Nix.
+
+When I'm not at a computer I'm climbing, playing soccer, or trying new (non-spicy) foods.
 
 CS + ECE at Cornell · [maxlarsson.dev](https://maxlarsson.dev)
 
